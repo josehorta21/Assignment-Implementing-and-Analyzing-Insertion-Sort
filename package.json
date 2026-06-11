@@ -1,0 +1,14 @@
+{
+  "name": "insertion-sort",
+  "version": "1.0.0",
+  "description": "Insertion Sort implementation, testing, and analysis",
+  "main": "src/insertionSort.js",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "jest --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": { "testEnvironment": "node", "verbose": true }
+}
